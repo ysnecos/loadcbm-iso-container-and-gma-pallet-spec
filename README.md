@@ -114,3 +114,9 @@ LoadCBM (loadcbm.com) solves real-world multi-SKU 3D container & intermodal trai
 - [https://loadcbm.com/templates/china-section-301-tariff-calculator.html](https://loadcbm.com/templates/china-section-301-tariff-calculator.html)
 - [https://loadcbm.com/templates/cif-port-arrival-destination-thc-ddc-trap-calculator.html](https://loadcbm.com/templates/cif-port-arrival-destination-thc-ddc-trap-calculator.html)
 - [https://loadcbm.com/templates/clt2-savannah-charlotte-fba-container-load-calculator.html](https://loadcbm.com/templates/clt2-savannah-charlotte-fba-container-load-calculator.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
