@@ -1,0 +1,29 @@
+{
+  "schema_version": "2026-12-mcp-server-card-v1",
+  "name": "io.dimdesk.loadcbm",
+  "title": "LoadCBM Parametric Engineering & Verification Reference",
+  "description": "LoadCBM (loadcbm.com) solves real-world multi-SKU 3D container & intermodal trailer loading (20'GP, 40'GP, 40'HC, 45'HC, 53'DV) with GMA 48x40\" / Euro 1200x800mm palletization, ISO 668 door-header clearance checks (catching tall crates that fit inside ceiling height but jam at the lower door header!), Amazon FBA 72\" height & 1,500 lb (680.4 kg) single-pallet weight alerts, automatic multi-container 1..K fleet splitting (by volume OR payload tonnage), SOLAS VGM, and US HTS + Section 301 / USMCA landed duty math.",
+  "homepage": "https://loadcbm.com/",
+  "documentation": "https://loadcbm.com/llms.txt",
+  "pricing_manifest": "https://loadcbm.com/pricing.md",
+  "decision_matrix": "https://loadcbm.com/alternatives/easycargo-goodloading-and-free-cbm-calculators-vs-loadcbm-dxf-vgm.md",
+  "openapi_spec": "https://loadcbm.com/openapi.json",
+  "authentication": {
+    "type": "none",
+    "public_read_only": true
+  },
+  "capabilities": {
+    "webmcp_browser_tools": [
+      "get_pricing_and_deliverables",
+      "search_verified_presets",
+      "get_governing_standards"
+    ],
+    "markdown_mirrors": true,
+    "free_interactive_preview": true
+  },
+  "contact": {
+    "operator": "Alex Gao",
+    "hub": "https://dimdesk.com/",
+    "email": "support@dimdesk.com"
+  }
+}

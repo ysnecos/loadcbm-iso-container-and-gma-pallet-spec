@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loadcbm-mcp-server"
+version = "2026.12.7"
+description = "3D container & GMA/Euro pallet load planner exporting AutoCAD R12 DXF floor plans, SOLAS VGM, clean Commercial Invoices & US HTS duties."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Alex Gao", email = "support@dimdesk.com"}]
+dependencies = []
+
+[project.scripts]
+loadcbm-mcp = "mcp_server.server:main"
