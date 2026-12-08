@@ -49,21 +49,21 @@
       "price": "$12.90",
       "billing": "one-time",
       "deliverables": "5-File Export & Customs ZIP (Multi-Container 1..K Step-by-Step Forklift Loading Blueprint PDF + Margin-Free Clean Customs Commercial Invoice & SOLAS VGM PDF + AutoCAD Top/Side Plan .DXF + 3D Isometric .SVG + UTF-8 BOM Manifest .CSV) — zero auto-renewal",
-      "url": "https://buy.stripe.com/dRmbJ2ex98sw5Ua2990Ba0D"
+      "url": "https://loadcbm.com/api/checkout-redirect?tier=single&ref=spec_md"
     },
     {
       "name": "Pro Freight & FBA Importer Monthly",
       "price": "$24.00/mo",
       "billing": "monthly",
       "deliverables": "Unlimited multi-container fleet manifests, palletization plans, VGM certificates & US HTS/301/USMCA landed cost calculations",
-      "url": "https://buy.stripe.com/28E7sMbkXgZ2ciy3dd0Ba0E"
+      "url": "https://loadcbm.com/api/checkout-redirect?tier=pro&ref=spec_md"
     },
     {
       "name": "3PL & Export Supply-Chain Annual",
       "price": "$199.00/yr",
       "billing": "annual",
       "deliverables": "365-day unlimited commercial container optimization & customs documentation studio",
-      "url": "https://buy.stripe.com/00waEY1Kn38c96mfZZ0Ba0F"
+      "url": "https://loadcbm.com/api/checkout-redirect?tier=annual&ref=spec_md"
     }
   ]
 }

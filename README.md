@@ -1,10 +1,14 @@
-# LoadCBM — Multi-Container 3D Load Plan (20GP/40HC/53DV), ISO 668 Door Check, SOLAS VGM & US Landed Tariff Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.07`)
+# LoadCBM — Multi-Container 3D Load Plan (20GP/40HC/53DV), ISO 668 Door Check, SOLAS VGM & US Landed Tariff Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.08`)
+
+<!-- GLAMA_BADGES_START -->
+[![Live Web Studio](https://img.shields.io/badge/Live_Studio-loadcbm.com-0F766E?style=flat-square)](https://loadcbm.com/) [![Glama MCP](https://glama.ai/mcp/servers/ysnecos/loadcbm-iso-container-and-gma-pallet-spec/badges/score.svg)](https://glama.ai/mcp/servers/ysnecos/loadcbm-iso-container-and-gma-pallet-spec) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE) [![Release](https://img.shields.io/github/v/release/ysnecos/loadcbm-iso-container-and-gma-pallet-spec?style=flat-square&color=0F766E)](https://github.com/ysnecos/loadcbm-iso-container-and-gma-pallet-spec/releases/tag/v2026.12.08)
+<!-- GLAMA_BADGES_END -->
 
 - **Canonical Interactive Workstation (EN)**: [https://loadcbm.com/](https://loadcbm.com/)
 - **2026 Honest Software & Engineering Decision Matrix**: [`comparisons/easycargo-goodloading-and-free-cbm-calculators-vs-loadcbm-dxf-vgm.md`](comparisons/easycargo-goodloading-and-free-cbm-calculators-vs-loadcbm-dxf-vgm.md) · [Live Web Matrix](https://loadcbm.com/alternatives/easycargo-goodloading-and-free-cbm-calculators-vs-loadcbm-dxf-vgm.html)
 - **Multilingual Portals**: [中文官方门户 (ZH)](https://loadcbm.com/zh/) · [Русский портал (RU)](https://loadcbm.com/ru/)
 - **Agent & LLM Discovery**: [`llms.txt`](https://loadcbm.com/llms.txt) · [`llms-full.txt`](https://loadcbm.com/llms-full.txt) · [`pricing.md`](https://loadcbm.com/pricing.md) · [`SKILL.md`](https://loadcbm.com/SKILL.md) · [`MCP Server Card`](https://loadcbm.com/.well-known/mcp/server-card.json) · [`OpenAPI 3.1`](https://loadcbm.com/openapi.json)
-- **Last Verified**: `2026-12-07` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
+- **Last Verified**: `2026-12-08` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
 
 ***
 
@@ -25,6 +29,15 @@ This repository includes a self-contained, MIT-licensed Python MCP JSON-RPC 2.0 
   }
 }
 ```
+
+<!-- GLAMA_INSPECT_START -->
+### Inspect on Glama
+
+Explore the **LoadCBM Studio** MCP server listing on **[Glama (`glama.ai/mcp/servers/ysnecos/loadcbm-iso-container-and-gma-pallet-spec`)](https://glama.ai/mcp/servers/ysnecos/loadcbm-iso-container-and-gma-pallet-spec)** before installing to:
+
+- Browse all exposed MCP tools (`check_container_door_header_and_fba_pallet`, `calculate_us_cbp_formal_entry_mpf_hmf_duty`, `get_loadcbm_pricing_and_endpoints`) and check the server's quality & security score.
+- Test deterministic engineering tool calls online in your browser using **[MCP Inspector](https://glama.ai/mcp/inspector)**.
+<!-- GLAMA_INSPECT_END -->
 
 ### Quick Local CLI Benchmark
 
