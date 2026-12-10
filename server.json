@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ysnecos/loadcbm-mcp",
-  "title": "LoadCBM Container & CBP Duty",
-  "description": "ISO container rear door-header clearance, GMA FBA pallet & U.S. CBP MPF/HMF tariff calculator.",
+  "name": "com.loadcbm/loadcbm-mcp",
+  "title": "LoadCBM 3D Container & Pallet",
+  "description": "ISO 20GP/40GP/40HC container door clearance, GMA pallet Ti-Hi & chargeable freight engine.",
   "websiteUrl": "https://loadcbm.com/",
   "repository": {
     "url": "https://github.com/ysnecos/loadcbm-iso-container-and-gma-pallet-spec",
     "source": "github"
   },
-  "version": "2026.12.8",
+  "version": "2026.12.11",
   "remotes": [
     {
       "type": "streamable-http",
